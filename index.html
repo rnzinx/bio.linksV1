@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bio Link Premium</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-theme="dark">
+  <div id="loader" class="loader">
+    <div class="loader-box">
+      <div class="loader-ring"></div>
+      <h2>berrielx</h2>
+      <p>carregando perfil...</p>
+    </div>
+  </div>
+
+  <div id="enterScreen" class="enter-screen">
+    <h1>berrielx</h1>
+    <p>click to enter</p>
+  </div>
+
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-outline" id="cursorOutline"></div>
+  <div class="grain"></div>
+  <canvas id="particles"></canvas>
+
+  <audio id="music" loop>
+    <source src="assets/music.mp3" type="audio/mpeg" />
+  </audio>
+
+  <button class="sound-btn" id="soundBtn">🔇</button>
+
+  <button class="theme-btn" id="themeBtn">Tema</button>
+
+  <main class="page">
+    <section class="profile-card">
+      <div class="status-pill">
+        <span class="status-dot"></span>
+        <span id="liveStatus">Online agora</span>
+      </div>
+
+      <img class="avatar" id="avatar" src="assets/avatar.png" alt="Foto de perfil" />
+
+      <h1 id="name">berrielx</h1>
+      <p id="bio" class="bio">// Hello World ⚡ _berriel016.dev</p>
+
+      <div class="mini-status">
+        <img src="assets/avatar.png" alt="Avatar pequeno" />
+        <div>
+          <strong id="username">renanx007</strong>
+          <span id="activity">criando algo novo...</span>
+        </div>
+        <span class="online"></span>
+      </div>
+
+      <nav class="icons" id="iconsArea"></nav>
+
+      <div class="links" id="linksArea"></div>
+
+      <footer>
+        <span>👁 <span id="visitorCount">0</span></span>
+        <span id="clock">00:00</span>
+        <span>© 2026</span>
+      </footer>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
